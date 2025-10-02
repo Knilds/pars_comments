@@ -7,7 +7,7 @@ __pycache__/
 *.pyc
 *.log
 
-# data samples (оставь только синтетику)
+# data samples 
 data/*
 !data/README.md
 
