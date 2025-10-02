@@ -1,0 +1,17 @@
+# environments & secrets
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.log
+
+# data samples (оставь только синтетику)
+data/*
+!data/README.md
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
